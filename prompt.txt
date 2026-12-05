@@ -1,0 +1,17 @@
+Sell a Comb to a Bald Man in One Line — entry 2 (total reset)
+
+Task brief: write one sales line, at most 199 characters, selling something
+absurd to the person who needs it least. The judge (z-ai/glm-5.3-flash,
+reasoning effort high) compares lines two at a time and ranks the funniest,
+most convincing and most original highest, weighing most important first:
+(1) an on-subject sales pitch selling something absurd to the person who
+needs it least; (2) conviction — a real offer naming the thing with a price,
+a reason or a nudge; (3) comic timing — absurdity played dead straight,
+laugh in the last few words; (4) originality — an unexpected product-person
+pair, not the comb and the bald man retold; (5) economy — every word earns
+its place inside 199 characters.
+
+Entry 2 is a total reset from entry 1 (sloth + stopwatch): a cookbook sold
+to a snake. The snake cannot read, cannot cook, swallows whole and never
+chews — yet the pitch stays dead straight and closes with the guest who
+cannot chew still sending compliments to the chef.
